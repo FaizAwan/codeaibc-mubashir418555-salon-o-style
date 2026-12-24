@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-salon-o-style
-salon-o-style by Mubashir khan
+# salon-o-style
+
+Built by **Mubashir khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/salon-o-style/
